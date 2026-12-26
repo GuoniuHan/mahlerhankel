@@ -1,0 +1,2 @@
+A8d rho0 [1, 1, 0, 0, 2] tau* [2, 8, 10] k [2, 0] gaps [0] Theta=0: True injective: True automaton: (True, {0: (6, 3)}) dets n<=40: True
+   equations [[1, 5, 9, 11], [2, 5, 9, 11], [3, 7, 13], [6, 7, 11], [8, 9], [10, 11], [12, 13], [14], [15], [16]]

@@ -1,0 +1,4 @@
+Example M:ex:M1 rho = [1, 2, 1] : True ( no gap (method P) )
+   numerical check (not part of a proof): 5 does not divide H_n, n <= 30: True
+same class mod 5 rho = [1, 2, -4] : True ( no gap (method P) )
+   numerical check (not part of a proof): 5 does not divide H_n, n <= 30: True

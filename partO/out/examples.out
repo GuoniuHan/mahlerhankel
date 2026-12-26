@@ -1,0 +1,2 @@
+Example O:ex:P (no gap) rho = [1, 2, 1] : law decided by the automaton: True ( no gap (method P) )
+Proposition O:prop:per2 (law false at n = 521) rho = [1, 5, -2, 5, 1] : law decided by the automaton: False (  )

@@ -1,0 +1,5 @@
+Example I:ex:deg3, law rho = [1, -3, -2, -2] : law decided by the automaton: True 
+   numerical check (not part of a proof), 2 <= n <= 30: True
+Example I:ex:deg3, outside the classes rho = [1, 3, 1, 1] : law decided by the automaton: False 
+Example I:ex:deg3b rho = [1, -2, 1, 1, 0, 3] : law decided by the automaton: True 
+   numerical check (not part of a proof), 2 <= n <= 30: True

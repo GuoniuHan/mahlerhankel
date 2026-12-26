@@ -1,0 +1,15 @@
+(1) N_0 = -1 - x - 2x^2 - x^3 - x^4, so Nbar = 1 + x + x^3 + x^4
+(2) the fixed points of one period of the H-fraction are the roots of x^3 z^2 + rhobar z + Nbar
+(3) period matrix: trace (1+x)^2 (1+x+x^2) = T, det x^16; C_0 = (1+x)^2, C_1 = T C_0, so sum C_i t^i = C_0/(1 + T t + x^16 t^2)
+(4) a Gamma^2 + b Gamma + c = 0 with
+    a = x^3 p, p = 2*x^6 + 8*x^5 + 16*x^4 + 16*x^3 + 11*x^2 + 4*x + 1
+    b = 2*x^8 + 10*x^7 + 26*x^6 + 40*x^5 + 43*x^4 + 31*x^3 + 16*x^2 + 5*x + 1
+    c = -8*x^7 - 23*x^6 - 35*x^5 - 37*x^4 - 28*x^3 - 15*x^2 - 5*x - 1
+    and (abar, bbar, cbar) is proportional to (x^3, rhobar, Nbar): Gammabar = Psibar
+(5) betabar = A_beta + B_beta Gammabar with A_beta = (X^6 + X^5 + X^2 + X + 1) * (X^13 + X^12 + X^6 + X^5 + X^2 + X + 1) / X^3 * (X^2 + X + 1)^2
+    B_beta = ((X + 1)^3 * (X^2 + X + 1), '/', X^3)
+(6) Rbar_0 = A + B Gammabar with A = (X^3 + X + 1) * (X^4 + X + 1) * (X^5 + X^4 + X^3 + X + 1) * (X^7 + X^6 + X^4 + X + 1) / (X^2 + X + 1)^2  and B = 0
+(7) Gammabar = g_e^2 + x g_o^2 with g_e, g_o in F_2(x)(Gammabar) (explicit)
+(8) ell(Rbar_0) = x (x^3+x+1)(x^4+x^3+1)(x^6+x^3+1) / (1+x+x^2)^3: the series Gammabar cancels
+(9) power sums p_1..p_8 = [0, 0, 0, 0, mu, 0, mu, 0] ; Tr(c_0) = mu
+ALL CHECKS PASSED

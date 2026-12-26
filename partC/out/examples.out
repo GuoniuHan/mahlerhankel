@@ -1,0 +1,4 @@
+Example C:ex:C2a, rho = 1 + 2x + 2x^3 : law decided: True  max degree of the partial quotients: 3
+   numerical check (not part of a proof), n <= 30: True
+rho = 1 + 4x + 2x^3 (Theorem C3) : law decided: True  max degree of the partial quotients: 3
+   numerical check (not part of a proof), n <= 30: True

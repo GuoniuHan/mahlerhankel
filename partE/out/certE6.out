@@ -1,0 +1,4 @@
+a = 0: 111 product states, 25 matrices (max degree 4), letters E = [(0, 1), (0, 2), (1, 1), (1, 2), (2, 1), (2, 2)], failures: 0
+a = 1: 111 product states, 25 matrices (max degree 4), letters E = [(0, 1), (0, 2), (1, 1), (1, 2), (2, 1), (2, 2)], failures: 0
+a = 2: 111 product states, 25 matrices (max degree 4), letters E = [(0, 1), (0, 2), (1, 1), (1, 2), (2, 1), (2, 2)], failures: 0
+certificate OK: for every a in F_3 the H-fraction of Y_a has all k_j = 0 and all v_j != 0

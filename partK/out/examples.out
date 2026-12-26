@@ -1,0 +1,5 @@
+Corollary K:cor:L rho = [1, 0, 1, 1] : law decided by the automaton: True
+   numerical check (not part of a proof), 2 <= n <= 30: True
+Corollary K:cor:deg4 (c) rho = [1, 1, 1, -1, 1] : law decided by the automaton: True
+   numerical check (not part of a proof), 2 <= n <= 30: True
+class (b), condition fails rho = [1, 0, 1, 1, 1] : law decided by the automaton: False
