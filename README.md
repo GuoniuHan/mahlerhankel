@@ -78,7 +78,7 @@ good, and nothing is claimed about them.
 has 175585 proved and 21011 open cases. The numbers above are those of
 [`mahlerhankel.pdf`](mahlerhankel.pdf), which contains two more theorems: Theorem G5
 (case G, 826 more cases) and Theorem M4 (case M, 8288 more cases). Their programs are
-`partG/certG5.sage` and `partM/certM4.sage`.
+`program/partG/certG5.sage` and `program/partM/certM4.sage`.
 
 ### The open cases
 
@@ -97,23 +97,26 @@ are exact: no floating point and no random choice is used in a proof. **Run each
 program from its own folder**, for example
 
 ```
-cd partE
+cd program/partE
 sage certE4.sage
 ```
 
-The programs of a folder `partX/` belong to Part X of the paper: a name such as
+All the programs are in the folder [`program/`](program). The programs of a folder
+`program/partX/` belong to Part X of the paper: a name such as
 `autoG.sage` always refers to the program of the part in which it is cited (the
-parts have their own, slightly different, versions). The script `run_all.sh` reruns
-every program below that produces an output and writes it to `partX/out/<program>.out`
+parts have their own, slightly different, versions). The script `program/run_all.sh` reruns
+every program below that produces an output and writes it to `program/partX/out/<program>.out`
 (about 25 minutes on 24 cores):
 
 ```
-sh run_all.sh
+sh program/run_all.sh
 ```
 
 ## Files
 
 The paper: [`mahlerhankel.pdf`](mahlerhankel.pdf).
+
+All the paths below are relative to the folder [`program/`](program).
 
 `lib/` (shared):
 
@@ -161,7 +164,7 @@ functions. Purely numerical tests are not included.
 | | `certO.sage` | Proposition O:prop:per2 (256 polynomials; the law fails at n = 521 or 781) | `sage certO.sage` | `out/certO.out` |
 | `partP` | `autoP5.sage` | Theorem P1 (`analyse_P(rho, shift=-1, zero_at=(1,))`) | library | |
 
-Lists of open cases: `opencasesb2.txt`, `opencasesb3.txt`, `opencasesb5.txt` (see above).
+Lists of open cases (in the main folder): `opencasesb2.txt`, `opencasesb3.txt`, `opencasesb5.txt` (see above).
 
 Data file: `partO/out/laws_L1.jsonl` (the 256 polynomials of Proposition O:prop:per2, read
 by `certO.sage`).
