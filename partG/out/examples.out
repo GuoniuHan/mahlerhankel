@@ -1,5 +1,0 @@
-Example G4a rho = [1, 1, -1, -1, 2, -2] : law decided by the automaton: True (  )
-   numerical check (not part of a proof), n <= 30: True
-Example G4b rho = [1, 1, -2, 1, 1, -2] : law decided by the automaton: True (  )
-   numerical check (not part of a proof), n <= 30: True
-open: some Lambda_j = 0 mod 9 rho = [1, -2, 0, -7] : law decided by the automaton: False (  )
