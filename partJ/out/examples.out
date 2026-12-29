@@ -1,5 +1,0 @@
-c_3 = 1 (law) rho = [1, 0, 1, 1] : law decided by the automaton: True
-   numerical check (not part of a proof), 2 <= n <= 30: True
-c_3 = 4 (law) rho = [1, 0, 1, 4] : law decided by the automaton: True
-   numerical check (not part of a proof), 2 <= n <= 30: True
-c_3 = 2 (no law) rho = [1, 0, 1, 2] : law decided by the automaton: False
