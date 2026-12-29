@@ -1,4 +1,0 @@
-cor:L: 36 classes mod 9, law v_3(H_n) = [n = 1 mod 3] (n >= 2): OK   (pre [2], per [1, 2] for 1 + x^2 + x^3)
-the 18 classes with c_3 = 2, 7 mod 9: law false: OK
-cor:B: rho = 1 + x^2 + 2x^3 + x^4 mod 9, law v_3(H_n) = [n = 1 mod 6] (n >= 2): OK   (pre [2], per [1, 1, 1, 1, 2], 4 states)
-cor:deg4: the 324 classes mod 9 of degree <= 4 with the law are exactly (a), (b), (c) (729 classes with rhobar a square or 1 left out): OK
