@@ -1,0 +1,12 @@
+p =  3:  2 classes certified; states 8-8, tuples 10-10
+p =  5: 20 classes certified; states 4-5, tuples 5-5
+p =  7:  2 classes certified; states 8-8, tuples 10-10
+p = 11: 50 classes certified; states 9-41, tuples 10-43
+p = 13:  4 classes certified; states 9-9, tuples 12-12
+p = 17:  8 classes certified; states 17-17, tuples 17-17
+p = 19: 16 classes certified; states 9-17, tuples 10-17
+p = 23:  4 classes certified; states 17-17, tuples 17-17
+p = 29: 38 classes certified; states 14-25, tuples 14-25
+p = 31: 26 classes certified; states 9-31, tuples 10-31
+mod 3, rhobar = 1 + x + 2x^3 + x^4: v_1 = 2, v_n = 1 for n != 1 (Corollary M:cor:mod3): OK
+ALL 170 CLASSES CERTIFIED (150 with p != 5), 24 s

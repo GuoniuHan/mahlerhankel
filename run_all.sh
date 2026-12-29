@@ -17,15 +17,14 @@ run() {   # run <part> <outname> <command...>
 ( run partE certE3 sage certE3.sage
   run partE certE4 sage certE4.sage
   run partE certE6 sage certE6.sage ) &
+( run partG certG5  sage certG5.sage ) &
 ( run partH familyH sage familyH.sage
   run partH certH1  sage certH1.sage ) &
 ( run partK tableK2 sage tableK2.sage D=4 cpus=6
-  run partK certK   sage certK.sage
-  run partK certL3  sage certL3.sage p=29 rho=1,5,-3,-5,1
-  run partK checkL3 sage checkL3.sage NMAX=6000 ) &
+  run partK certK   sage certK.sage ) &
 ( run partK classK1 sage classK1.sage D=9 ) &
 ( run partM certM3  sage certM3.sage
-  run partM checkL3 sage checkL3.sage NMAX=6000 ) &
+  run partM certM4  sage certM4.sage ) &
 ( run partO certO sage certO.sage ) &
 wait
 rm -f "$ROOT"/part*/*.sage.py
