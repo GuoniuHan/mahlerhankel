@@ -1,7 +1,0 @@
-(1) U_1 = (-s + 2)*x^2 - s*x + 1 , v_1 = s - 3 ; T_2(x) = M_0(T_2(x^2)) with M_0 = [[x^3, 1], [0, x^2 + s*x + 1]]
-    alphabet: 31 symbols (U, v); v in ['-1', '-1/2', '-s - 1', '-s - 2', 's - 1', 's - 2']
-    66 factors of length 3
-(2) closure: 172 product states, 186 edges, 53 matrices: every emitted symbol is in the alphabet, v != 0, every emitted factor is in F3
-(3) at every consumption o - i >= 2 (capped at 6): an input is always consumed after it was emitted
-(4) block structure: v_o = -1/2 (o = 0 mod 4), v_o = +-sqrt3 - 1 (o odd), v_o a unit (o = 2 mod 4), for all o >= 2
-ALL CHECKS PASSED
